@@ -1,0 +1,16 @@
+.board-row {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.square {
+  display: flex;
+  border: 1px solid black;
+  height: 100px;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+.board-container {
+  margin: 10rem;
+}
